@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>🚀 Super Advanced Real-Time Dashboard</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #081827;
+  color: #eaf2ff;
+  padding: 20px;
+}
+.card {
+  background: #112b45;
+  padding: 15px;
+  border-radius: 10px;
+  width: 360px;
+  margin-bottom: 15px;
+}
+button {
+  padding: 8px 14px;
+  margin: 4px;
+  cursor: pointer;
+}
+pre {
+  background: #06121f;
+  padding: 10px;
+  border-radius: 6px;
+}
+.alert {
+  color: #ffb703;
+}
+canvas {
+  max-width: 700px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>📡 Super Advanced ISS Tracker</h1>
+
+<div class="card">
+  <p>Latitude: <span id="lat">--</span></p>
+  <p>Longitude: <span id="lng">--</span></p>
+  <p>Speed: <span id="speed">--</span> km/h</p>
+  <p>Updated: <span id="time">--</span></p>
+</div>
+
+<button id="pause">⏸ Pause</button>
+<button id="resume">▶ Resume</button>
+
+<h3>📈 ISS Movement History</h3>
+<canvas id="chart"></canvas>
+
+<h3>📊 Polling Stats</h3>
+<pre id="stats"></pre>
+
+<h3>⚠ System Alerts</h3>
+<div id="alerts"></div>
+
+<script src="cache-manager.js"></script>
+<script src="polling-manager.js"></script>
+<script src="data-sources.js"></script>
+<script src="alerts.js"></script>
+<script src="visualizer.js"></script>
+<script src="dashboard.js"></script>
+<script src="real-time-demos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

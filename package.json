@@ -1,0 +1,8 @@
+{
+  "name": "super-advanced-dashboard",
+  "version": "2.0.0",
+  "description": "Super advanced real-time polling dashboard",
+  "scripts": {
+    "start": "echo Open index.html"
+  }
+}
